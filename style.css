@@ -1,0 +1,362 @@
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background-color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: black;
+}
+p{
+    font-size:large;
+    line-height: 1.4;
+}
+.navbar ul{
+    list-style-type: none;
+    background-color: #8AB551;
+    padding:0px;
+    margin:0px;
+    overflow: hidden;
+    position:sticky;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+   
+}
+.navbar a{
+    color:black;
+    text-decoration: none;
+    padding:15px;
+    display:block;
+    text-align:center;
+    position:sticky;
+
+    
+}
+.navbar a:hover{
+    background-color: #002B7F;
+    position:sticky;
+
+}
+.navbar li{
+    float: left;
+    position:sticky;
+    
+}
+header{
+    
+    background-color: #58B551;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: black;
+    top:0px;
+    right:0px;
+    position: stick;
+   margin-left: auto;
+   margin-right: auto;
+    border-bottom: black; border-width: 5px; border-style: solid;
+z-index: 9999;
+}
+button{
+    background-color:#58B551;
+    color: black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+    padding: 10px 10px;
+    margin-right: 80px;
+    margin-bottom: 10px;
+
+}
+footer{
+    background-color: #8AB551;
+    color: black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+.viewing{
+    background-color: white;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    color:black
+}
+
+#diagram{
+    float: left;
+    margin-right: 10px;
+    padding-right: 10px;
+    margin-bottom: 15px;
+    
+}
+#diagram1{
+    float: center;
+    margin-right: 10px;
+    padding-right: 10px;
+    margin-bottom: 15px;
+    
+}
+#diagram2{
+    float: right;
+    margin-right: 10px;
+    padding-right: 10px;
+    margin-bottom: 15px;
+    
+}
+#table{
+    float: right;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    
+}
+#rightfigure{
+    float: right;
+}
+
+main{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-left: 200px;
+    margin-right: 200px;
+}
+#rightimage{
+    float:right;
+    margin-left: 10px;
+}
+
+.header1{
+    
+    background: url(images/curacaoheader.jpg);
+    background-size: cover; 
+  background-position: center; 
+  background-repeat: no-repeat; 
+  background-attachment: fixed; 
+  width: 100%;
+  height: 100vh;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: xx-large;
+    color: #002B7F;
+    top:0px;
+    right:0px;
+    position: stick;
+   margin-left: 0px;
+   margin-right: 0px;
+   margin-top: 0px;
+    border: black; border-width: 5px; border-style: solid;
+z-index: 9999;
+}
+.header1 div h2{
+    position:absolute;
+    bottom: 200px;
+    right: 0px;
+    width: 500px;
+    background-color: aliceblue;
+    padding: 10px;
+
+
+}
+.header1 h1{
+    float: right;
+    width: 500px;
+    background-color: aliceblue;
+    padding: 10px;
+
+
+}
+.header1 > h2{
+    position: absolute;
+    bottom: 100px;
+    left:0px;
+    margin:20px;
+    width: 500px;
+    background-color: aliceblue;
+    padding: 10px;
+
+
+}
+.navbar{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    
+}
+.navbar1 ul{
+    list-style-type: none;
+    background-color: aliceblue;
+    padding:0px;
+    margin:0px;
+    overflow: hidden;
+    position:sticky;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+   
+}
+.navbar1 a{
+    color:#002B7F;
+    text-decoration: none;
+    padding:15px;
+    display:block;
+    text-align:center;
+    position:sticky;
+
+    
+}
+.navbar1 a:hover{
+    background-color: #002B7F;
+    position:sticky;
+    color: aliceblue;
+
+}
+.navbar1 li{
+    float: left;
+    position:sticky;
+}
+#viewingbutton{
+background-color: #002B7F;
+font-family:Georgia, 'Times New Roman', Times, serif;
+color:aliceblue;
+}
+.arrow{
+    position: absolute;
+    font-size: 4rem;
+    text-decoration: none;
+    color: grey;
+    animation: bounce 3s infinite;
+    border:grey ;
+    
+
+}
+@keyframes bounce{
+    0%, 100%{transform: translateY(0);}
+    50% {transform: translateY(8px);}
+}
+.introsection{
+position: relative;
+}
+#section2{
+    background-image: url(images/Curacao\ vs\ Trinidad\ -\ Copy.jpg);
+    background-size: cover; 
+  background-position: center; 
+  background-repeat: no-repeat; 
+  background-attachment: fixed; 
+  margin-left: -200px;
+  margin-right: -200px;
+}
+#section3{
+    background-image: url(images/memories-on-35mm-d8cwbw41IO8-unsplash.jpg);
+    background-size: cover; 
+  background-position: center; 
+  background-repeat: no-repeat; 
+  background-attachment: fixed; 
+  margin-left: -200px;
+  margin-right: -200px;
+}
+#firstword{
+    float: left;
+  width: 0.7em;
+  font-size: 400%;
+  font-family: algerian, courier;
+  line-height: 80%;
+}
+
+#subsection2{
+    margin-left: 200px;
+    margin-right: 200px;
+}
+#diagramsubsection{
+    float:left;
+}
+.header2{
+    
+    background: url(images/Barbados.jpg);
+    background-size: cover; 
+  background-position: center; 
+  background-repeat: no-repeat; 
+  background-attachment: fixed; 
+  width: 100%;
+  height: 100vh;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: xx-large;
+    color:#097a07;
+    top:0px;
+    right:0px;
+    position: stick;
+   margin-left: 0px;
+   margin-right: 0px;
+   margin-top: 0px;
+    border: black; border-width: 5px; border-style: solid;
+z-index: 9999;
+}
+.header2 div h2{
+    position:absolute;
+    bottom: 200px;
+    right: 0px;
+    width: 500px;
+    background-color: white;
+    padding: 10px;
+
+
+}
+.header2 h1{
+    float: right;
+    width: 500px;
+    background-color:white;
+    padding: 10px;
+
+
+}
+.header2 > h2{
+    position: absolute;
+    bottom: 100px;
+    left:0px;
+    margin:20px;
+    width: 500px;
+    background-color: white;
+    padding: 10px;
+}
+.navbar2 ul{
+    list-style-type: none;
+    background-color: #097a07;
+    padding:0px;
+    margin:0px;
+    overflow: hidden;
+    position:sticky;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    border: 5px;
+    border-color: black;
+   
+}
+.navbar2 a{
+    color:black;
+    text-decoration: none;
+    padding:15px;
+    display:block;
+    text-align:center;
+    position:sticky;
+
+    
+}
+.navbar2 a:hover{
+    background-color: white;
+    position:sticky;
+    color: #097a07;
+    opaciy: 0.5;
+
+}
+.navbar2 li{
+    float: left;
+    position:sticky;
+}
+#viewingbutton1{
+background-color: white;
+font-family:Georgia, 'Times New Roman', Times, serif;
+color: #097a07;
+}
+#whysection{
+    background-image: url(images/whysectionback.jpg);
+    background-size: cover; 
+  background-position: center; 
+  background-repeat: no-repeat; 
+  background-attachment: fixed; 
+  margin-left: -200px;
+  margin-right: -200px;
+}
+#story1section3{
+    background-image: url(images/michel-diaz-rodriguez-OcMQgxcMnX8-unsplash.jpg);
+    background-size: cover; 
+  background-position: center; 
+  background-repeat: no-repeat; 
+  background-attachment: fixed; 
+  margin-left: -200px;
+  margin-right: -200px;
+}
